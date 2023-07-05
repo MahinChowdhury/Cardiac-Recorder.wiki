@@ -28,3 +28,6 @@
 
 ## Delete a record
 <img src="https://i.ibb.co/D7WHzjX/photo9.jpg" alt="photo9" width="400px" height="800px">
+
+
+**Readme** : [Readme](https://github.com/MahinChowdhury/Cardiac-Recorder/blob/main/README.md)
