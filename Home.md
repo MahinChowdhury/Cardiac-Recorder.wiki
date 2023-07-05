@@ -6,4 +6,4 @@ We understand the importance of staying fit and healthy, which inspired us to cr
 
 Our mission is to empower individuals to take control of their records and well-being. CardiacRecorder is here to support you every step of the way on your journey to a healthier and more active life. Join us in revolutionizing how people track and improve their overall fitness. Let CardiacRecorder be your trusted companion for achieving your fitness goals and leading a happier and healthier life.
 
-**Next** : [Work Distribution](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Work-Distribution)
+**Next** : [Documentation Using JavaDoc](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Documentation-Using-Javadoc)
