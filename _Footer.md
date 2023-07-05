@@ -1,1 +1,0 @@
-[Work Distribution](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Work-Distribution)
