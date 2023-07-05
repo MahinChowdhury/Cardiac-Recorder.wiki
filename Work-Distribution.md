@@ -4,7 +4,7 @@
     <th style="padding: 10px;">Fyad (1907080)</th>
   </tr>
   <tr>
-    <td style="padding: 10px;">App : UI design,Firebase,Authentication,RecycleView</td>
+    <td style="padding: 10px;">UI design,Firebase,Authentication,RecycleView,Records add,delete,edit</td>
     <td style="padding: 10px;">Layout Design</td>
   </tr>
   <tr>
