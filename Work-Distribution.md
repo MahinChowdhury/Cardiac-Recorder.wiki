@@ -16,3 +16,5 @@
     <td style="padding: 10px;">UML diagram,Mockup Design</td>
   </tr>
 </table>
+
+**Next :** [Workflow](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Workflow)
