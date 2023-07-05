@@ -6,4 +6,4 @@ Javadoc for Android is a documentation generation tool used to create documentat
 
 <br>
 
-[Mockup Design](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Mockup-Design)
+**Next:** [Mockup Design](https://github.com/MahinChowdhury/Cardiac-Recorder/wiki/Mockup-Design)
